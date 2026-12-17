@@ -52,7 +52,7 @@ The system automates the lead management process:
 | Webhooks | Lead data intake |
 
 ## Workflow Architecture
-
+![AI Real Estate Lead Management Architecture](documentation/workflow-architecture.png)
 ```text
 Customer Enquiry
        |
