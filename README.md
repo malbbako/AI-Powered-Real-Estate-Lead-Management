@@ -98,6 +98,7 @@ Alert       |
 ```
 
 *The diagram represents the intended logical flow. Actual node connections and notification placement may differ slightly depending on the final n8n implementation.*
+![Workflow Architecture](./documentation/workflow-architecture.png)
 
 ## AI Analysis
 
