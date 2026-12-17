@@ -53,52 +53,9 @@ The system automates the lead management process:
 
 ## Workflow Architecture
 ![AI Real Estate Lead Management Architecture](documentation/workflow-architecture.png)
-```text
-Customer Enquiry
-       |
-       v
-   n8n Webhook
-       |
-       v
-Data Validation
-       |
-       v
-Google Sheets Lookup
-       |
-       v
- Duplicate Check
-       |
-   +---+---+
-   |       |
-   v       v
-Duplicate  New Lead
-   |       |
-   v       v
-Telegram  Gemini AI
-Alert       |
-            v
-       Structured AI
-          Analysis
-            |
-            v
-        Merge Data
-            |
-            v
-       Google Sheets
-            |
-            v
-      Priority Check
-        /       \
-       v         v
-  High Priority  Normal
-   Notification Follow-up
-            |
-            v
-       Gmail Confirmation
-```
 
 *The diagram represents the intended logical flow. Actual node connections and notification placement may differ slightly depending on the final n8n implementation.*
-![Workflow Architecture](./documentation/workflow-architecture.png)
+
 
 ## AI Analysis
 
